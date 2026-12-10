@@ -20,6 +20,27 @@ app.get('/api/ping', (req, res) => {
 
 app.use(morgan('dev'));
 
+let dbPromise;
+function ensureDb() {
+  if (!dbPromise) {
+    const uri = process.env.MONGODB_URI || 'mongodb://localhost:27017/glowcare';
+    dbPromise = connectDB(uri).then((dbUp) => {
+      if (!dbUp) {
+        console.log('Running with the in-memory product store (12 seed products).');
+        console.log('To use MongoDB, start it and set MONGODB_URI in .env, then run `npm run seed`.');
+      }
+      return dbUp;
+    });
+  }
+  return dbPromise;
+}
+
+app.use('/api', async (req, res, next) => {
+  if (req.path === '/ping') return next();
+  await ensureDb();
+  next();
+});
+
 app.get('/api/health', (req, res) => {
   res.json({ success: true, status: 'ok', service: 'glowcare-api' });
 });
@@ -31,16 +52,12 @@ app.use('/api/newsletter', newsletterRoutes);
 app.use(notFound);
 app.use(errorHandler);
 
-async function start() {
-  const uri = process.env.MONGODB_URI || 'mongodb://localhost:27017/glowcare';
-  const dbUp = await connectDB(uri);
-  if (!dbUp) {
-    console.log('Running with the in-memory product store (12 seed products).');
-    console.log('To use MongoDB, start it and set MONGODB_URI in .env, then run `npm run seed`.');
-  }
-  app.listen(PORT, () => {
-    console.log(`GlowCare API running on http://localhost:${PORT}`);
+if (!process.env.VERCEL && require.main === module) {
+  ensureDb().then(() => {
+    app.listen(PORT, () => {
+      console.log(`GlowCare API running on http://localhost:${PORT}`);
+    });
   });
 }
 
-start();
+module.exports = app;
