@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-ink font-sans antialiased;
+}
+
+::selection {
+  background: #e7decf;
+  color: #1c1917;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #faf6ef;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8cdbb;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #bfae97;
+}
+
+input, select, textarea {
+  @apply outline-none;
+}
