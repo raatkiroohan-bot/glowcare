@@ -17,6 +17,32 @@ export default function OrderSuccess() {
       .finally(() => setLoading(false));
   }, [orderId]);
 
+  useEffect(() => {
+    if (!order || !window.fbq) return;
+
+    const trackedKey = `meta_purchase_${order.orderId}`;
+    if (sessionStorage.getItem(trackedKey)) return;
+
+    window.fbq(
+      'track',
+      'Purchase',
+      {
+        value: order.total,
+        currency: order.currency || 'INR',
+        content_type: 'product',
+        content_ids: order.items.map((item) => item.productId),
+        contents: order.items.map((item) => ({
+          id: item.productId,
+          quantity: item.quantity,
+          item_price: item.price,
+        })),
+      },
+      { eventID: order.orderId }
+    );
+
+    sessionStorage.setItem(trackedKey, '1');
+  }, [order]);
+
   if (loading) return <p className="text-center text-earth py-20">Loading your order…</p>;
 
   if (error || !order) {
