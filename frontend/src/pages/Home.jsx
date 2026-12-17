@@ -10,10 +10,10 @@ import Newsletter from '../components/Newsletter.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
 
 const CATEGORIES = [
-  { category: 'Cleanser', blurb: 'Gentle daily washes', image: '/api/images/gentle-cloud-foaming-cleanser.jpg' },
+  { category: 'Cleanser', blurb: 'Gentle daily washes', image: '/images/gentle-cloud-foaming-cleanser.jpg' },
   { category: 'Serum', blurb: 'Targeted treatments', image: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop' },
-  { category: 'Moisturizer', blurb: 'Deep, lasting hydration', image: '/api/images/hydra-barrier-moisturiser.jpg' },
-  { category: 'Sunscreen', blurb: 'Invisible daily SPF', image: '/api/images/invisible-matte-sunscreen-spf-50.jpg' },
+  { category: 'Moisturizer', blurb: 'Deep, lasting hydration', image: '/images/hydra-barrier-moisturiser.jpg' },
+  { category: 'Sunscreen', blurb: 'Invisible daily SPF', image: '/images/invisible-matte-sunscreen-spf-50.jpg' },
 ];
 
 const BENEFITS = [
