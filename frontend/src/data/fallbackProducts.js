@@ -22,10 +22,10 @@ const fallbackProducts = [
       "Soothes sensitive skin",
       "pH-balanced formula"
     ],
-    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=900&auto=format&fit=crop",
+    "image": "/api/images/gentle-cloud-foaming-cleanser.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=900&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=900&auto=format&fit=crop"
+      "/api/images/gentle-cloud-foaming-cleanser.jpg",
+      "/api/images/hydra-barrier-moisturiser.jpg"
     ],
     "stock": 48,
     "rating": 4.6,
@@ -54,10 +54,10 @@ const fallbackProducts = [
       "Reduces redness and flaking",
       "Non-greasy finish"
     ],
-    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=900&auto=format&fit=crop",
+    "image": "/api/images/hydra-barrier-moisturiser.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=900&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=900&auto=format&fit=crop"
+      "/api/images/hydra-barrier-moisturiser.jpg",
+      "/api/images/ceramide-repair-night-cream.jpg"
     ],
     "stock": 36,
     "rating": 4.8,
@@ -118,10 +118,10 @@ const fallbackProducts = [
       "Matte, non-greasy finish",
       "Makeup-friendly"
     ],
-    "image": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=900&auto=format&fit=crop",
+    "image": "/api/images/invisible-matte-sunscreen-spf-50.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=900&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=900&auto=format&fit=crop"
+      "/api/images/invisible-matte-sunscreen-spf-50.jpg",
+      "/api/images/gentle-cloud-foaming-cleanser.jpg"
     ],
     "stock": 52,
     "rating": 4.5,
@@ -182,9 +182,9 @@ const fallbackProducts = [
       "Lightweight, non-sticky",
       "Layers well under creams"
     ],
-    "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=900&auto=format&fit=crop",
+    "image": "/api/images/hyaluronic-deep-hydration-serum.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=900&auto=format&fit=crop",
+      "/api/images/hyaluronic-deep-hydration-serum.jpg",
       "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=900&auto=format&fit=crop"
     ],
     "stock": 40,
@@ -214,10 +214,10 @@ const fallbackProducts = [
       "Calms stressed skin",
       "Improves elasticity"
     ],
-    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=900&auto=format&fit=crop",
+    "image": "/api/images/ceramide-repair-night-cream.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=900&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=900&auto=format&fit=crop"
+      "/api/images/ceramide-repair-night-cream.jpg",
+      "/api/images/hydra-barrier-moisturiser.jpg"
     ],
     "stock": 28,
     "rating": 4.9,
@@ -278,9 +278,9 @@ const fallbackProducts = [
       "Soothes and refreshes",
       "Doubles as a face mist"
     ],
-    "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?q=80&w=900&auto=format&fit=crop",
+    "image": "/api/images/rose-water-hydrating-toner.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?q=80&w=900&auto=format&fit=crop",
+      "/api/images/rose-water-hydrating-toner.jpg",
       "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=900&auto=format&fit=crop"
     ],
     "stock": 60,
@@ -310,10 +310,10 @@ const fallbackProducts = [
       "Fragrance-free",
       "Reef-friendly formula"
     ],
-    "image": "https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=900&auto=format&fit=crop",
+    "image": "/api/images/mineral-sunscreen-spf-30.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1552046122-03184de85e08?q=80&w=900&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=900&auto=format&fit=crop"
+      "/api/images/mineral-sunscreen-spf-30.jpg",
+      "/api/images/invisible-matte-sunscreen-spf-50.jpg"
     ],
     "stock": 38,
     "rating": 4.4,

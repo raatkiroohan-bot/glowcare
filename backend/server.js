@@ -1,4 +1,5 @@
 require('dotenv').config();
+const path = require('path');
 const express = require('express');
 const cors = require('cors');
 const morgan = require('morgan');
@@ -13,6 +14,7 @@ const PORT = process.env.PORT || 5000;
 
 app.use(cors());
 app.use(express.json());
+app.use('/api/images', express.static(path.join(__dirname, 'public', 'images')));
 
 app.get('/api/ping', (req, res) => {
   res.json({ success: true, pong: true, service: 'glowcare-api', time: new Date().toISOString() });
